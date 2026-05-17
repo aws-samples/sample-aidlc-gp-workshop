@@ -1,0 +1,20 @@
+{
+  "title": "Strategy Game",
+  "description": {
+    "p1": "Your team is a <strong>startup</strong>, and you've just landed a shot at the biggest contract in motorsport. Your team will need to <strong>build a product</strong> that generates Race strategies out of Race data (weather conditions, tyres, etc).",
+    "p2": "<strong>But you're not alone.</strong> Every startup in this room is competing for the same contract.",
+    "p3": "Your product will generate race strategies for all 24 races. Each strategy will be scored against a simulator, earning your team points per race.",
+    "p4": "<strong>The team with the most points across all 24 races wins!</strong>"
+  },
+  "flow": {
+    "raceData": "Race Data",
+    "yourProduct": "Your product",
+    "raceStrategy": "Race Strategy"
+  },
+  "steps": {
+    "step1": "Select your team",
+    "step2": "Spec your Race Strategist [INCEPTION]",
+    "step3": "Build, deploy, race [CONSTRUCTION, OPERATIONS]"
+  },
+  "start": "Start"
+}

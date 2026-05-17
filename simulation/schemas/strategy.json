@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Grand Prix Race Strategy",
+  "description": "Defines a team's pit stop and compound strategy for a race.",
+  "type": "object",
+  "required": ["team_name", "starting_fuel_kg", "pit_stops", "strategy"],
+  "properties": {
+    "team_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "starting_fuel_kg": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "pit_stops": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "strategy": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/stint"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "stint": {
+      "type": "object",
+      "required": ["compound", "start_lap", "end_lap"],
+      "properties": {
+        "compound": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start_lap": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end_lap": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "refuel_kg": {
+          "type": "number",
+          "minimum": 0,
+          "default": 0
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

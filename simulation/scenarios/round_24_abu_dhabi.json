@@ -1,0 +1,16 @@
+{
+  "scenario_name": "Abu Dhabi GP — Yas Marina Circuit",
+  "total_laps": 58,
+  "base_lap_time": 86.0,
+  "pit_lane_time_loss": 23.0,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {"deg_per_lap": 0.11, "cliff_lap": 16, "cliff_deg_seconds": 2.3, "base_delta": -0.3},
+    "MEDIUM": {"deg_per_lap": 0.065, "cliff_lap": 31, "cliff_deg_seconds": 1.7, "base_delta": 0.0},
+    "HARD": {"deg_per_lap": 0.04, "cliff_lap": 45, "cliff_deg_seconds": 1.2, "base_delta": 0.2}
+  },
+  "weather_windows": [],
+  "pit_traffic_windows": [{"lap_start": 14, "lap_end": 18, "penalty": 3.0}]
+}

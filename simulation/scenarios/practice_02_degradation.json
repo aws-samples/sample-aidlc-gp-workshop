@@ -1,0 +1,30 @@
+{
+  "scenario_name": "High Degradation — Singapore Street Circuit",
+  "total_laps": 61,
+  "base_lap_time": 95.0,
+  "pit_lane_time_loss": 28.0,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.8,
+  "fuel_effect_per_kg": 0.022,
+  "available_compounds": {
+    "SOFT": {
+      "deg_per_lap": 0.25,
+      "cliff_lap": 10,
+      "cliff_deg_seconds": 4.0,
+      "base_delta": -0.3
+    },
+    "MEDIUM": {
+      "deg_per_lap": 0.15,
+      "cliff_lap": 18,
+      "cliff_deg_seconds": 3.0,
+      "base_delta": 0.0
+    },
+    "HARD": {
+      "deg_per_lap": 0.08,
+      "cliff_lap": 30,
+      "cliff_deg_seconds": 2.0,
+      "base_delta": 0.2
+    }
+  },
+  "weather_windows": []
+}

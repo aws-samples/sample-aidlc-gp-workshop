@@ -1,0 +1,17 @@
+{
+  "scenario_name": "Miami GP — Miami International Autodrome",
+  "total_laps": 57,
+  "base_lap_time": 89.5,
+  "pit_lane_time_loss": 23.5,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {"deg_per_lap": 0.15, "cliff_lap": 12, "cliff_deg_seconds": 3.0, "base_delta": -0.3},
+    "MEDIUM": {"deg_per_lap": 0.09, "cliff_lap": 26, "cliff_deg_seconds": 2.2, "base_delta": 0.0},
+    "HARD": {"deg_per_lap": 0.055, "cliff_lap": 40, "cliff_deg_seconds": 1.5, "base_delta": 0.2}
+  },
+  "weather_windows": [],
+  "pit_traffic_windows": [{"lap_start": 10, "lap_end": 14, "penalty": 3.0}],
+  "safety_car_windows": [{"start_lap": 35, "end_lap": 38, "lap_time": 110.0}]
+}

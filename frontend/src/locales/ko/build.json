@@ -1,0 +1,70 @@
+{
+  "mode": {
+    "spec": "스펙",
+    "build": "빌드"
+  },
+  "header": {
+    "productSpec": "\u2014 제품 사양",
+    "modify": "수정",
+    "buildingV": "V{{version}} 빌드 중...",
+    "raceEngineerBuilding": "레이스 엔지니어가 V{{version}}을 빌드 중...",
+    "elapsed": "경과 시간",
+    "tools": "도구"
+  },
+  "loading": {
+    "title": "레이스 엔지니어가 AI 레이스 전략가를 빌드 중...",
+    "line1": "> 레이스 엔지니어 초기화 중...",
+    "line2": "> PRD 읽기 및 요구사항 분석 중...",
+    "line3": "> 전략 코드 및 테스트 작성 중...",
+    "line4": "> 24개 챔피언십 시나리오 실행 중...",
+    "line5": "> 결과 최종화 중...",
+    "autonomous": "에이전트가 자율적으로 작동합니다 — 각 단계가 완료될 때마다 출력이 표시됩니다."
+  },
+  "stats": {
+    "version": "버전",
+    "time": "시간",
+    "championship": "챔피언십",
+    "tokensUsed": "사용 토큰",
+    "budgetLeft": "남은 예산",
+    "buildSuccess": "빌드 성공",
+    "podiums": "포디엄",
+    "cost": "비용"
+  },
+  "insights": {
+    "title": "빌드 인사이트",
+    "roleYou": "나",
+    "roleGuardrail": "콘텐츠 정책",
+    "generating": "빌드 인사이트 생성 중...",
+    "translating": "빌드 인사이트 번역 중...",
+    "inputPlaceholder": "이 빌드에 대해 추가 질문하세요...",
+    "ask": "질문"
+  },
+  "sections": {
+    "specDecisions": "스펙 결정 사항",
+    "raceResults": "레이스 결과",
+    "dnfTooltip": "완주 실패 \u2014 타이어 또는 전략 오류",
+    "dnf": "DNF",
+    "standings": "챔피언십 순위",
+    "generatedCode": "생성된 코드",
+    "fullOutput": "전체 빌드 출력",
+    "buildLog": "빌드 로그",
+    "buildFailed": "빌드 v{{version}} 실패"
+  },
+  "tokens": {
+    "tokenBudget": "토큰 예산",
+    "remaining": "남음",
+    "purchasing": "구매 중...",
+    "buyTokens": "토큰 25K 구매",
+    "penalty": "패널티: 구매당 챔피언십 \u22125점"
+  },
+  "actions": {
+    "modifySpecRerun": "스펙 수정 후 재실행",
+    "buildStarting": "빌드가 자동으로 시작됩니다..."
+  },
+  "chart": {
+    "title": "빌드 성능",
+    "raceTime": "레이스 시간",
+    "tokensUsed": "사용 토큰",
+    "dnfSuffix": "DNF"
+  }
+}

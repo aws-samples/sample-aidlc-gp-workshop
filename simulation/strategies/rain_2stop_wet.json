@@ -1,0 +1,10 @@
+{
+  "team_name": "Guardrails Racing",
+  "starting_fuel_kg": 96.8,
+  "pit_stops": 2,
+  "strategy": [
+    {"compound": "MEDIUM", "start_lap": 1, "end_lap": 17},
+    {"compound": "WET", "start_lap": 18, "end_lap": 30},
+    {"compound": "HARD", "start_lap": 31, "end_lap": 44}
+  ]
+}

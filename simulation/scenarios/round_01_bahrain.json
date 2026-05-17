@@ -1,0 +1,17 @@
+{
+  "scenario_name": "Bahrain GP — Sakhir",
+  "total_laps": 57,
+  "base_lap_time": 90.5,
+  "pit_lane_time_loss": 23.0,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {"deg_per_lap": 0.14, "cliff_lap": 13, "cliff_deg_seconds": 2.8, "base_delta": -0.3},
+    "MEDIUM": {"deg_per_lap": 0.08, "cliff_lap": 28, "cliff_deg_seconds": 2.0, "base_delta": 0.0},
+    "HARD": {"deg_per_lap": 0.05, "cliff_lap": 42, "cliff_deg_seconds": 1.4, "base_delta": 0.2}
+  },
+  "weather_windows": [],
+  "pit_traffic_windows": [{"lap_start": 11, "lap_end": 15, "penalty": 3.0}],
+  "safety_car_windows": [{"start_lap": 22, "end_lap": 25, "lap_time": 110.0}]
+}

@@ -1,0 +1,17 @@
+{
+  "scenario_name": "Mexico GP — Autodromo Hermanos Rodriguez",
+  "total_laps": 71,
+  "base_lap_time": 78.0,
+  "pit_lane_time_loss": 22.0,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {"deg_per_lap": 0.14, "cliff_lap": 13, "cliff_deg_seconds": 2.8, "base_delta": -0.3},
+    "MEDIUM": {"deg_per_lap": 0.08, "cliff_lap": 26, "cliff_deg_seconds": 2.0, "base_delta": 0.0},
+    "HARD": {"deg_per_lap": 0.05, "cliff_lap": 40, "cliff_deg_seconds": 1.4, "base_delta": 0.2},
+    "WET": {"deg_per_lap": 0.045, "cliff_lap": 36, "cliff_deg_seconds": 1.4, "base_delta": 1.0}
+  },
+  "weather_windows": [{"type": "rain", "start_lap": 45, "end_lap": 60}],
+  "pit_traffic_windows": [{"lap_start": 11, "lap_end": 15, "penalty": 3.0}]
+}

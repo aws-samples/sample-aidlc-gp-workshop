@@ -1,0 +1,40 @@
+{
+  "teamSelect": {
+    "title": "Strategy Grand Prix",
+    "subtitle": "Choose your team and enter the race",
+    "leaderboard": "Leaderboard",
+    "allTimeRecords": "All-Time Records",
+    "admin": "Admin",
+    "enterName": "Enter your name to join the team",
+    "nicknamePlaceholder": "Your nickname...",
+    "joining": "Joining...",
+    "enterRace": "Enter the Race",
+    "loadingTeams": "Loading teams..."
+  },
+  "kebab": {
+    "leaderboard": "Leaderboard",
+    "allTimeRecords": "All-Time Records",
+    "members": "Members ({{count}})",
+    "leaveTeam": "Leave Team"
+  },
+  "membersPanel": {
+    "title": "Team Members",
+    "noMembers": "No members yet"
+  },
+  "allTime": {
+    "title": "All-Time",
+    "subtitle": "Records",
+    "noRecords": "No completed 24-race runs yet."
+  },
+  "projector": {
+    "title": "Championship Standings",
+    "pos": "POS",
+    "team": "TEAM",
+    "points": "POINTS",
+    "races": "RACES"
+  },
+  "gamePaused": {
+    "title": "Game Paused",
+    "subtitle": "The game is temporarily paused and will resume soon."
+  }
+}

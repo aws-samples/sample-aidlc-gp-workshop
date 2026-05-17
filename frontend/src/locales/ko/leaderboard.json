@@ -1,0 +1,40 @@
+{
+  "teamSelect": {
+    "title": "전략 그랑프리",
+    "subtitle": "팀을 선택하고 레이스에 참여하세요",
+    "leaderboard": "리더보드",
+    "allTimeRecords": "역대 기록",
+    "admin": "관리자",
+    "enterName": "닉네임을 입력하고 팀에 합류하세요",
+    "nicknamePlaceholder": "닉네임...",
+    "joining": "참여 중...",
+    "enterRace": "레이스 참여",
+    "loadingTeams": "팀 로딩 중..."
+  },
+  "kebab": {
+    "leaderboard": "리더보드",
+    "allTimeRecords": "역대 기록",
+    "members": "멤버 ({{count}}명)",
+    "leaveTeam": "팀 떠나기"
+  },
+  "membersPanel": {
+    "title": "팀 멤버",
+    "noMembers": "아직 멤버가 없습니다"
+  },
+  "allTime": {
+    "title": "역대",
+    "subtitle": "기록",
+    "noRecords": "24개 레이스 완주 기록이 아직 없습니다."
+  },
+  "projector": {
+    "title": "챔피언십 순위",
+    "pos": "순위",
+    "team": "팀",
+    "points": "포인트",
+    "races": "레이스"
+  },
+  "gamePaused": {
+    "title": "게임 일시 중지",
+    "subtitle": "게임이 일시적으로 중지되었습니다. 곧 재개됩니다."
+  }
+}

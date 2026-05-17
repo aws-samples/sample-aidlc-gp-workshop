@@ -1,0 +1,8 @@
+[
+  {
+    "name": "default",
+    "description": "GP workshop deploy target (account derived from --profile)",
+    "account": "123456789012",
+    "region": "us-west-2"
+  }
+]

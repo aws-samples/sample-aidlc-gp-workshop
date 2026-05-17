@@ -1,0 +1,17 @@
+{
+  "scenario_name": "Spanish GP — Barcelona",
+  "total_laps": 66,
+  "base_lap_time": 77.5,
+  "pit_lane_time_loss": 22.0,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {"deg_per_lap": 0.13, "cliff_lap": 14, "cliff_deg_seconds": 2.6, "base_delta": -0.3},
+    "MEDIUM": {"deg_per_lap": 0.075, "cliff_lap": 29, "cliff_deg_seconds": 1.9, "base_delta": 0.0},
+    "HARD": {"deg_per_lap": 0.045, "cliff_lap": 44, "cliff_deg_seconds": 1.3, "base_delta": 0.2},
+    "WET": {"deg_per_lap": 0.05, "cliff_lap": 35, "cliff_deg_seconds": 1.5, "base_delta": 1.0}
+  },
+  "weather_windows": [{"type": "rain", "start_lap": 30, "end_lap": 42}],
+  "pit_traffic_windows": [{"lap_start": 12, "lap_end": 16, "penalty": 3.0}]
+}

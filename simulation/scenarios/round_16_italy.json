@@ -1,0 +1,17 @@
+{
+  "scenario_name": "Italian GP — Monza",
+  "total_laps": 53,
+  "base_lap_time": 80.0,
+  "pit_lane_time_loss": 24.5,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {"deg_per_lap": 0.09, "cliff_lap": 20, "cliff_deg_seconds": 2.0, "base_delta": -0.3},
+    "MEDIUM": {"deg_per_lap": 0.05, "cliff_lap": 35, "cliff_deg_seconds": 1.5, "base_delta": 0.0},
+    "HARD": {"deg_per_lap": 0.03, "cliff_lap": 50, "cliff_deg_seconds": 1.0, "base_delta": 0.2}
+  },
+  "weather_windows": [],
+  "pit_traffic_windows": [{"lap_start": 18, "lap_end": 22, "penalty": 3.0}],
+  "safety_car_windows": [{"start_lap": 28, "end_lap": 31, "lap_time": 100.0}]
+}

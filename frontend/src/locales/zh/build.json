@@ -1,0 +1,70 @@
+{
+  "mode": {
+    "spec": "规格",
+    "build": "构建"
+  },
+  "header": {
+    "productSpec": "— 产品规格",
+    "modify": "修改",
+    "buildingV": "正在构建 V{{version}}...",
+    "raceEngineerBuilding": "赛车工程师正在构建 V{{version}}...",
+    "elapsed": "已用时间",
+    "tools": "工具"
+  },
+  "loading": {
+    "title": "赛车工程师正在构建您的 AI 赛车策略师...",
+    "line1": "> 初始化赛车工程师...",
+    "line2": "> 读取 PRD 并分析需求...",
+    "line3": "> 编写策略代码和测试...",
+    "line4": "> 运行 24 个锦标赛场景...",
+    "line5": "> 整理最终结果...",
+    "autonomous": "智能体自主运行——每个步骤完成后输出结果。"
+  },
+  "stats": {
+    "version": "版本",
+    "time": "时间",
+    "championship": "锦标赛",
+    "tokensUsed": "已用 Token",
+    "budgetLeft": "剩余预算",
+    "buildSuccess": "构建成功",
+    "podiums": "登台次数",
+    "cost": "费用"
+  },
+  "insights": {
+    "title": "构建洞察",
+    "roleYou": "您",
+    "roleGuardrail": "内容政策",
+    "generating": "正在生成构建洞察...",
+    "translating": "正在翻译构建洞察...",
+    "inputPlaceholder": "就本次构建提问...",
+    "ask": "提问"
+  },
+  "sections": {
+    "specDecisions": "规格决策",
+    "raceResults": "比赛结果",
+    "dnfTooltip": "未完成比赛——轮胎或策略故障",
+    "dnf": "DNF",
+    "standings": "锦标赛积分榜",
+    "generatedCode": "生成的代码",
+    "fullOutput": "完整构建输出",
+    "buildLog": "构建日志",
+    "buildFailed": "构建 v{{version}} 失败"
+  },
+  "tokens": {
+    "tokenBudget": "Token 预算",
+    "remaining": "剩余",
+    "purchasing": "购买中...",
+    "buyTokens": "购买 25K Token",
+    "penalty": "惩罚：每次购买扣除 5 个锦标赛积分"
+  },
+  "actions": {
+    "modifySpecRerun": "修改规格并重新运行",
+    "buildStarting": "构建即将自动开始..."
+  },
+  "chart": {
+    "title": "构建性能",
+    "raceTime": "比赛时间",
+    "tokensUsed": "已用 Token",
+    "dnfSuffix": "DNF"
+  }
+}

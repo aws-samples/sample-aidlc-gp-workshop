@@ -1,0 +1,11 @@
+{
+  "team_name": "Context Window GP",
+  "starting_fuel_kg": 109.8,
+  "pit_stops": 3,
+  "strategy": [
+    {"compound": "SOFT", "start_lap": 1, "end_lap": 10},
+    {"compound": "MEDIUM", "start_lap": 11, "end_lap": 28},
+    {"compound": "MEDIUM", "start_lap": 29, "end_lap": 45},
+    {"compound": "HARD", "start_lap": 46, "end_lap": 61}
+  ]
+}

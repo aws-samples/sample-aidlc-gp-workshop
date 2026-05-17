@@ -1,0 +1,17 @@
+{
+  "scenario_name": "Belgian GP — Spa-Francorchamps",
+  "total_laps": 44,
+  "base_lap_time": 105.0,
+  "pit_lane_time_loss": 23.0,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {"deg_per_lap": 0.13, "cliff_lap": 14, "cliff_deg_seconds": 2.6, "base_delta": -0.3},
+    "MEDIUM": {"deg_per_lap": 0.075, "cliff_lap": 28, "cliff_deg_seconds": 1.9, "base_delta": 0.0},
+    "HARD": {"deg_per_lap": 0.045, "cliff_lap": 41, "cliff_deg_seconds": 1.3, "base_delta": 0.2}
+  },
+  "weather_windows": [],
+  "pit_traffic_windows": [{"lap_start": 12, "lap_end": 16, "penalty": 3.0}],
+  "safety_car_windows": [{"start_lap": 18, "end_lap": 21, "lap_time": 125.0}]
+}

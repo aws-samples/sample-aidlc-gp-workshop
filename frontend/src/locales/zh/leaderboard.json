@@ -1,0 +1,40 @@
+{
+  "teamSelect": {
+    "title": "策略大奖赛",
+    "subtitle": "选择您的车队并参赛",
+    "leaderboard": "排行榜",
+    "allTimeRecords": "历史记录",
+    "admin": "管理",
+    "enterName": "输入您的名字以加入车队",
+    "nicknamePlaceholder": "您的昵称...",
+    "joining": "加入中...",
+    "enterRace": "参加比赛",
+    "loadingTeams": "加载车队中..."
+  },
+  "kebab": {
+    "leaderboard": "排行榜",
+    "allTimeRecords": "历史记录",
+    "members": "成员 ({{count}})",
+    "leaveTeam": "离开车队"
+  },
+  "membersPanel": {
+    "title": "车队成员",
+    "noMembers": "暂无成员"
+  },
+  "allTime": {
+    "title": "历史",
+    "subtitle": "记录",
+    "noRecords": "暂无已完成的 24 场比赛记录。"
+  },
+  "projector": {
+    "title": "锦标赛积分榜",
+    "pos": "名次",
+    "team": "车队",
+    "points": "积分",
+    "races": "场次"
+  },
+  "gamePaused": {
+    "title": "游戏已暂停",
+    "subtitle": "游戏暂时已暂停，即将恢复。"
+  }
+}

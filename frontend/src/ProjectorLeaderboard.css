@@ -1,0 +1,152 @@
+.projector-leaderboard {
+  position: fixed;
+  inset: 0;
+  background: #0a0a0f;
+  color: #f0f0f5;
+  display: flex;
+  flex-direction: column;
+  z-index: 9999;
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  overflow: hidden;
+}
+
+.projector-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 3rem;
+  border-bottom: 2px solid #2a2a3a;
+  flex-shrink: 0;
+}
+
+.projector-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  margin: 0;
+}
+
+.projector-exit {
+  background: #1a1a25;
+  border: 1px solid #2a2a3a;
+  color: #a0a0b8;
+  padding: 0.5rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.projector-exit:hover {
+  border-color: #e10600;
+  color: #e10600;
+}
+
+.projector-table {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem 3rem 2rem;
+}
+
+.projector-table-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #2a2a3a;
+  margin-bottom: 0.5rem;
+}
+
+.projector-table-header .projector-pos,
+.projector-table-header .projector-name,
+.projector-table-header .projector-points,
+.projector-table-header .projector-races {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #a0a0b8;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: none;
+}
+
+.projector-row {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.25rem 2rem;
+  border-radius: 12px;
+  transition: background 0.15s;
+}
+
+.projector-row:nth-child(odd) {
+  background: rgba(26, 26, 37, 0.5);
+}
+
+.projector-row:hover {
+  background: rgba(42, 42, 58, 0.6);
+}
+
+.projector-pos {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  font-weight: 800;
+  background: #1a1a25;
+  color: #a0a0b8;
+  flex-shrink: 0;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+}
+
+.projector-row.active .projector-pos {
+  background: #e10600;
+  color: white;
+}
+
+.projector-color {
+  width: 6px;
+  height: 48px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.projector-name {
+  flex: 1;
+  font-size: 1.5rem;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.projector-points {
+  font-size: 1.4rem;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  color: #a0a0b8;
+  white-space: nowrap;
+  font-weight: 700;
+  min-width: 120px;
+  text-align: right;
+}
+
+.projector-row.active .projector-points {
+  color: #22c55e;
+}
+
+.projector-penalty {
+  color: #e10600;
+  font-size: 1rem;
+}
+
+.projector-races {
+  font-size: 1.1rem;
+  color: #a0a0b8;
+  white-space: nowrap;
+  min-width: 80px;
+  text-align: right;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+}

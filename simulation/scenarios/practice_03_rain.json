@@ -1,0 +1,43 @@
+{
+  "scenario_name": "Rain Threat — Spa-Francorchamps",
+  "total_laps": 44,
+  "base_lap_time": 105.0,
+  "pit_lane_time_loss": 24.0,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 2.2,
+  "fuel_effect_per_kg": 0.028,
+  "available_compounds": {
+    "SOFT": {
+      "deg_per_lap": 0.14,
+      "cliff_lap": 12,
+      "cliff_deg_seconds": 3.0,
+      "base_delta": -0.3
+    },
+    "MEDIUM": {
+      "deg_per_lap": 0.08,
+      "cliff_lap": 25,
+      "cliff_deg_seconds": 2.0,
+      "base_delta": 0.0
+    },
+    "HARD": {
+      "deg_per_lap": 0.05,
+      "cliff_lap": 38,
+      "cliff_deg_seconds": 1.5,
+      "base_delta": 0.2
+    },
+    "WET": {
+      "deg_per_lap": 0.03,
+      "cliff_lap": 50,
+      "cliff_deg_seconds": 1.0,
+      "base_delta": 1.0
+    }
+  },
+  "weather_windows": [
+    {
+      "type": "rain",
+      "start_lap": 18,
+      "end_lap": 30,
+      "probability": 0.4
+    }
+  ]
+}

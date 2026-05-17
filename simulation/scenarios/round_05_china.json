@@ -1,0 +1,17 @@
+{
+  "scenario_name": "Chinese GP — Shanghai",
+  "total_laps": 56,
+  "base_lap_time": 94.0,
+  "pit_lane_time_loss": 24.0,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {"deg_per_lap": 0.11, "cliff_lap": 17, "cliff_deg_seconds": 2.4, "base_delta": -0.3},
+    "MEDIUM": {"deg_per_lap": 0.065, "cliff_lap": 33, "cliff_deg_seconds": 1.7, "base_delta": 0.0},
+    "HARD": {"deg_per_lap": 0.04, "cliff_lap": 48, "cliff_deg_seconds": 1.2, "base_delta": 0.2},
+    "WET": {"deg_per_lap": 0.05, "cliff_lap": 35, "cliff_deg_seconds": 1.5, "base_delta": 1.0}
+  },
+  "weather_windows": [{"type": "rain", "start_lap": 28, "end_lap": 38}],
+  "pit_traffic_windows": [{"lap_start": 15, "lap_end": 19, "penalty": 3.0}]
+}

@@ -1,0 +1,70 @@
+{
+  "mode": {
+    "spec": "スペック",
+    "build": "ビルド"
+  },
+  "header": {
+    "productSpec": "— プロダクトスペック",
+    "modify": "変更",
+    "buildingV": "V{{version}}をビルド中...",
+    "raceEngineerBuilding": "レースエンジニアがV{{version}}をビルド中...",
+    "elapsed": "経過時間",
+    "tools": "ツール"
+  },
+  "loading": {
+    "title": "レースエンジニアがAI レースストラテジストをビルドしています...",
+    "line1": "> レースエンジニアを初期化中...",
+    "line2": "> PRDを読み込み、要件を分析中...",
+    "line3": "> 戦略コードとテストを作成中...",
+    "line4": "> 24のチャンピオンシップシナリオを実行中...",
+    "line5": "> 結果を確定中...",
+    "autonomous": "エージェントは自律的に動作します — 各ステップ完了時に出力が表示されます。"
+  },
+  "stats": {
+    "version": "バージョン",
+    "time": "タイム",
+    "championship": "チャンピオンシップ",
+    "tokensUsed": "使用トークン",
+    "budgetLeft": "残りバジェット",
+    "buildSuccess": "ビルド成功",
+    "podiums": "ポディウム",
+    "cost": "コスト"
+  },
+  "insights": {
+    "title": "ビルドインサイト",
+    "roleYou": "あなた",
+    "roleGuardrail": "コンテンツポリシー",
+    "generating": "ビルドインサイトを生成中...",
+    "translating": "ビルドインサイトを翻訳中...",
+    "inputPlaceholder": "このビルドについてフォローアップの質問をする...",
+    "ask": "質問する"
+  },
+  "sections": {
+    "specDecisions": "スペックの決定事項",
+    "raceResults": "レース結果",
+    "dnfTooltip": "完走失敗 — タイヤまたは戦略の失敗",
+    "dnf": "DNF",
+    "standings": "チャンピオンシップ順位",
+    "generatedCode": "生成されたコード",
+    "fullOutput": "完全なビルド出力",
+    "buildLog": "ビルドログ",
+    "buildFailed": "ビルド v{{version}} 失敗"
+  },
+  "tokens": {
+    "tokenBudget": "トークンバジェット",
+    "remaining": "残り",
+    "purchasing": "購入中...",
+    "buyTokens": "25Kトークンを購入",
+    "penalty": "ペナルティ：購入ごとに −5 チャンピオンシップポイント"
+  },
+  "actions": {
+    "modifySpecRerun": "スペックを変更して再実行",
+    "buildStarting": "ビルドが自動的に開始されます..."
+  },
+  "chart": {
+    "title": "ビルドパフォーマンス",
+    "raceTime": "レースタイム",
+    "tokensUsed": "使用トークン",
+    "dnfSuffix": "DNF"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "carousel": {
+    "objectiveTitle": "目标",
+    "objectiveP1": "您是正在构建AI赛车策略师的产品负责人。您的产品将根据真实比赛数据生成进站策略——轮胎配方、天气、燃油量等。",
+    "objectiveP2": "模拟器将在赛季所有24站大奖赛中运行您的策略，为每站比赛产生一个成绩时间。您的成绩将与所有其他车队进行比较，以确定完赛排名和锦标赛积分。",
+    "objectiveHighlight": "积分最多的车队赢得比赛。",
+    "stepsTitle": "步骤",
+    "stepSpec": "规格",
+    "stepSpecDesc": "回答6个简短问题来定义您的AI赛车策略师——风险、进站次数、天气、优先级、方法和编程方式。",
+    "stepBuild": "构建",
+    "stepBuildDesc": "赛车工程师AI将以您的规格作为蓝图来构建策略代理。",
+    "stepIterate": "迭代",
+    "stepIterateDesc": "查看结果、完善您的规格并重新构建，以提升锦标赛排名。",
+    "swipeHint": "左右滑动查看更多信息 →",
+    "strategy101Title": "赛车策略101",
+    "strategy101Intro": "大奖赛策略师是幕后的\"棋手\"：他们的唯一工作是找出让车手从起点到终点最快的方式，然后确保这一切成真。简而言之，他们决定：",
+    "tyresLabel": "轮胎",
+    "tyresDesc": "大奖赛有软胎、中性胎、硬胎和雨胎。软胎速度快但磨损快——硬胎更耐用但速度较慢。在雨天使用干胎有发生事故和DNF（未完成比赛）的风险。",
+    "pitStopsLabel": "进站",
+    "pitStopsDesc": "每次换胎停站需要约20–30秒。两次进站之间的行程称为<strong>一个stint</strong>——两停比赛有3个stint，每个stint使用不同的轮胎。时机把握是决定胜负的关键。",
+    "weatherLabel": "天气",
+    "weatherDesc": "雨水改变一切。换雨胎太晚可能发生事故——换得太早则会损失配速。",
+    "safetyCarLabel": "安全车",
+    "safetyCarDesc": "赛道发生事故时，安全车会让车辆聚拢并降低所有人的速度。在安全车期间进站所耗费的时间大幅减少——在此时机恰当地进站可以扭转比赛局势。",
+    "fuelLabel": "燃油",
+    "fuelDesc": "车重越大越慢。策略师需要权衡燃油加载量与配速之间的取舍。",
+    "jsonInputSummary": "JSON输入格式（供技术人员参考）",
+    "outputTitle": "您的策略师产出什么",
+    "outputIntro": "对于每站大奖赛，您的AI策略师必须制定一个比赛计划——本质上回答两个问题：",
+    "stintsLabel": "STINT划分",
+    "stintsDesc": "如何将比赛划分为多个stint——每个stint使用哪种轮胎，以及何时进站。计划必须涵盖从起点到终点的每一圈，并且至少使用2种不同的干胎配方（锦标赛规则要求）。",
+    "fuelOutputLabel": "燃油",
+    "fuelOutputDesc": "起步时需加载多少燃油。比赛途中不能加油——加太多车辆会重而慢，加太少则无法完赛。",
+    "dnfNote": "如果策略违反规则或产生错误格式，该站比赛的成绩将被记为DNF（未完成比赛）。",
+    "jsonOutputSummary": "JSON输出格式（供技术人员参考）",
+    "sddTitle": "为什么采用规格驱动开发？",
+    "sddP1": "您可以用一句话告诉AI要构建什么——但模糊的指令会产生模糊的结果。您会花更多时间来回沟通，而且没有人记得为什么做出了某些决定。",
+    "sddP2": "规格将思考置于前置。您清晰地一次性定义好需求——然后AI第一次就构建正确。减少修改，提升成果。",
+    "sddP3": "它也让所有人保持一致。领导层了解决策内容，构建者知道要交付什么，整个团队无需阅读代码即可审查需求。",
+    "sddHighlight": "您的规格越清晰，您的AI赛车策略师就越出色。"
+  },
+  "buttons": {
+    "joinSession": "加入会话 →",
+    "startSpec": "开始收集规格 →",
+    "shipToEngineering": "提交给工程团队 →"
+  },
+  "specComplete": "规格完成——您的策略正在构建中！",
+  "racingToNext": "正在驶向下一个决策点...",
+  "reviewChoices": "在提交给赛车工程师之前，请检查您的选择。",
+  "finalNotesLabel": "还有什么要告诉赛车工程师的吗？",
+  "finalNotesPlaceholder": "可选：添加背景信息、限制条件或创意想法...",
+  "needFloorToShip": "您需要发言权才能提交",
+  "decision": {
+    "rankHint": "拖动以重新排序——#1为最高优先级",
+    "moveUp": "上移",
+    "moveDown": "下移",
+    "dismiss": "关闭",
+    "inputPlaceholder": "提问或输入自定义内容...",
+    "sendToSpecLead": "发送给规格负责人",
+    "waitingForSpecLead": "等待规格负责人...",
+    "confirmChoice": "确认选择",
+    "specifications": "规格",
+    "previousBuildInsights": "历史构建洞察",
+    "buildVersion": "构建 {{version}}"
+  },
+  "topics": {
+    "riskProfile": "风险偏好",
+    "pitStopBudget": "进站次数预算",
+    "weatherGamble": "天气赌注",
+    "strategicPriorities": "战略优先级",
+    "implementationApproach": "实现方法",
+    "codingMethodology": "编程方法论"
+  },
+  "pitLaneLabels": ["风险", "进站", "天气", "优先级", "方法", "方式"],
+  "narratives": {
+    "riskProfile": "您的策略师应该承担多大风险？保守策略能保住现有成果——稳定完赛，不会DNF。激进策略可能获得3个位置——也可能失去5个。",
+    "pitStopBudget": "每次进站约需22秒。您的策略师最多应计划几次进站？",
+    "weatherGamble": "雨水是最大的平衡器。当乌云压境时，您的策略师是立即反应还是为位置而赌一把？",
+    "strategicPriorities": "拖动以排列您的策略师在实时决策时最看重的因素。",
+    "implementationApproach": "选择您的赛车工程师构建策略代码的方式。",
+    "codingMethodology": "为您的赛车工程师选择编程方法论。"
+  },
+  "sliderLabels": {
+    "risk": {
+      "1": "稳健为主",
+      "5": "平衡",
+      "10": "激进出击"
+    },
+    "weather": {
+      "1": "立即进站",
+      "3": "观望等待",
+      "5": "赌一把——坚持不换"
+    }
+  },
+  "options": {
+    "pitStop": [
+      "最多1次进站——保护赛道位置",
+      "最多2次进站——平衡配速与位置",
+      "不限次数——AI根据条件自行决定",
+      "尽可能少进站——仅在必须时进站"
+    ],
+    "priorities": [
+      "轮胎寿命——保护橡胶，延长stint",
+      "适应能力——对变化条件快速反应",
+      "进攻窗口——有机会时全力出击"
+    ],
+    "approach": ["基于LLM", "启发式", "动态规划", "枚举与模拟"],
+    "approachDesc": [
+      "将每个场景数据发送给AI LLM模型并生成策略",
+      "根据您的规格决策编写基于规则的if/then代码",
+      "在所有圈次/配方状态中使用最短路径算法",
+      "尝试所有有效组合，模拟每种情况，保留最快的"
+    ],
+    "methodology": [
+      "测试驱动开发——先写测试，再写代码通过",
+      "差异审查——先写代码，再审查并迭代"
+    ],
+    "methodologyDesc": [
+      "先编写测试作为通过标准，然后迭代直到全部通过。可预测，易审计。",
+      "先编写代码，然后审查差异并迭代提升质量。更快产出初稿，适合探索性开发。"
+    ],
+    "multiSelectNote": "最多选择2项——多选将触发并行构建"
+  }
+}

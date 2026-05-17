@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Grand Prix Race Scenario",
+  "description": "Defines the race conditions, tyre compounds, and weather for a simulation run.",
+  "type": "object",
+  "required": [
+    "scenario_name",
+    "total_laps",
+    "base_lap_time",
+    "pit_lane_time_loss",
+    "available_compounds"
+  ],
+  "properties": {
+    "scenario_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "total_laps": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "base_lap_time": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "pit_lane_time_loss": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "car_delta": {
+      "type": "number",
+      "default": 0.0
+    },
+    "fuel_kg_per_lap": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "fuel_effect_per_kg": {
+      "type": "number",
+      "minimum": 0
+    },
+    "available_compounds": {
+      "type": "object",
+      "minProperties": 2,
+      "additionalProperties": {
+        "$ref": "#/$defs/compound_spec"
+      }
+    },
+    "weather_windows": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/weather_window"
+      }
+    },
+    "pit_traffic_windows": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/pit_traffic_window"
+      }
+    },
+    "safety_car_windows": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/safety_car_window"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "compound_spec": {
+      "type": "object",
+      "required": ["deg_per_lap", "cliff_lap", "cliff_deg_seconds"],
+      "properties": {
+        "deg_per_lap": {
+          "type": "number",
+          "minimum": 0
+        },
+        "cliff_lap": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cliff_deg_seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "base_delta": {
+          "type": "number",
+          "default": 0.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "weather_window": {
+      "type": "object",
+      "required": ["type", "start_lap", "end_lap"],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["rain", "dry"]
+        },
+        "start_lap": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end_lap": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "probability": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "default": 1.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "pit_traffic_window": {
+      "type": "object",
+      "required": ["lap_start", "lap_end", "penalty"],
+      "properties": {
+        "lap_start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "lap_end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "penalty": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "safety_car_window": {
+      "type": "object",
+      "required": ["start_lap", "end_lap", "lap_time"],
+      "properties": {
+        "start_lap": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end_lap": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "lap_time": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

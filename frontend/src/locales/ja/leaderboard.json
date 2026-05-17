@@ -1,0 +1,40 @@
+{
+  "teamSelect": {
+    "title": "ストラテジー グランプリ",
+    "subtitle": "チームを選んでレースに参加しよう",
+    "leaderboard": "リーダーボード",
+    "allTimeRecords": "歴代記録",
+    "admin": "管理者",
+    "enterName": "チームに参加するには名前を入力してください",
+    "nicknamePlaceholder": "ニックネーム...",
+    "joining": "参加中...",
+    "enterRace": "レースに参加する",
+    "loadingTeams": "チームを読み込み中..."
+  },
+  "kebab": {
+    "leaderboard": "リーダーボード",
+    "allTimeRecords": "歴代記録",
+    "members": "メンバー ({{count}})",
+    "leaveTeam": "チームを離れる"
+  },
+  "membersPanel": {
+    "title": "チームメンバー",
+    "noMembers": "まだメンバーがいません"
+  },
+  "allTime": {
+    "title": "歴代",
+    "subtitle": "記録",
+    "noRecords": "24レースの完走記録はまだありません。"
+  },
+  "projector": {
+    "title": "チャンピオンシップ順位",
+    "pos": "順位",
+    "team": "チーム",
+    "points": "ポイント",
+    "races": "レース数"
+  },
+  "gamePaused": {
+    "title": "ゲーム一時停止",
+    "subtitle": "ゲームは一時的に停止しています。まもなく再開されます。"
+  }
+}

@@ -1,0 +1,14 @@
+# Secrets (local environment files are never committed)
+.env.local
+
+# CDK Build Artifacts
+cdk/cdk.out/
+cdk/node_modules/
+
+# CLI Internals (kept fully local — deployed-state.json contains
+# account-specific runtime/role ARNs and must not be committed for
+# this public sample)
+.cli/*
+
+# Ephemeral Staging
+.cache/*

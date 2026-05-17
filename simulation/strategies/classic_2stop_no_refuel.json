@@ -1,0 +1,10 @@
+{
+  "team_name": "Token Limit Motorsport",
+  "starting_fuel_kg": 108.3,
+  "pit_stops": 2,
+  "strategy": [
+    {"compound": "SOFT", "start_lap": 1, "end_lap": 14},
+    {"compound": "MEDIUM", "start_lap": 15, "end_lap": 40},
+    {"compound": "HARD", "start_lap": 41, "end_lap": 57}
+  ]
+}

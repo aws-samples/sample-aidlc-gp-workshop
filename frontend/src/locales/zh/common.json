@@ -1,0 +1,47 @@
+{
+  "gp": "GP",
+  "pts": "分",
+  "of": "共",
+  "yes": "是",
+  "no": "否",
+  "loading": "加载中...",
+  "back": "返回",
+  "exit": "退出",
+  "you": "你",
+  "speaking": "发言中",
+  "frozen": "（已冻结）",
+  "final": "（最终）",
+  "na": "暂无",
+  "lines": "行",
+  "remaining": "剩余",
+  "version": "版本",
+  "reconnecting": "重新连接中...",
+  "phaseLabels": {
+    "product_discovery": "规格说明"
+  },
+  "shortApproach": {
+    "Dynamic Programming": "动态规划",
+    "Enumerate & Simulate": "枚举与模拟"
+  },
+  "handRaise": {
+    "youHaveFloor": "你正在发言",
+    "releaseFloor": "放弃发言权",
+    "requesting": "请求中...",
+    "hasFloor": "{{name}} 正在发言",
+    "takeOver": "抢夺发言权",
+    "requestFloor": "申请发言权"
+  },
+  "telemetry": {
+    "question": "问题",
+    "of": "共",
+    "phase": "阶段",
+    "funcSpecs": "功能规格",
+    "techSpecs": "技术规格",
+    "progress": "进度"
+  },
+  "confirm": {
+    "checkTeamReady": "确认团队已准备好继续",
+    "yesLetsGo": "好的，出发",
+    "notYet": "还没准备好"
+  }
+}

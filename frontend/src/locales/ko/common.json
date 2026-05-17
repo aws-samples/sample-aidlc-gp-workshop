@@ -1,0 +1,47 @@
+{
+  "gp": "GP",
+  "pts": "pts",
+  "of": "/",
+  "yes": "네",
+  "no": "아니요",
+  "loading": "로딩 중...",
+  "back": "뒤로",
+  "exit": "나가기",
+  "you": "나",
+  "speaking": "발언 중",
+  "frozen": "(확정)",
+  "final": "(최종)",
+  "na": "N/A",
+  "lines": "줄",
+  "remaining": "남음",
+  "version": "버전",
+  "reconnecting": "재연결 중...",
+  "phaseLabels": {
+    "product_discovery": "사양 정의"
+  },
+  "shortApproach": {
+    "Dynamic Programming": "DP 솔버",
+    "Enumerate & Simulate": "열거 & 시뮬"
+  },
+  "handRaise": {
+    "youHaveFloor": "발언권이 있습니다",
+    "releaseFloor": "발언권 반납",
+    "requesting": "요청 중...",
+    "hasFloor": "{{name}} 님이 발언 중",
+    "takeOver": "발언권 가져오기",
+    "requestFloor": "발언권 요청"
+  },
+  "telemetry": {
+    "question": "질문",
+    "of": "/",
+    "phase": "단계",
+    "funcSpecs": "기능 사양",
+    "techSpecs": "기술 사양",
+    "progress": "진행 상황"
+  },
+  "confirm": {
+    "checkTeamReady": "팀이 진행할 준비가 됐는지 확인하세요",
+    "yesLetsGo": "네, 시작합시다",
+    "notYet": "아직 아니에요"
+  }
+}

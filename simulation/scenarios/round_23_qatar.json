@@ -1,0 +1,16 @@
+{
+  "scenario_name": "Qatar GP — Lusail International Circuit",
+  "total_laps": 57,
+  "base_lap_time": 82.5,
+  "pit_lane_time_loss": 22.0,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {"deg_per_lap": 0.16, "cliff_lap": 11, "cliff_deg_seconds": 3.2, "base_delta": -0.3},
+    "MEDIUM": {"deg_per_lap": 0.09, "cliff_lap": 24, "cliff_deg_seconds": 2.2, "base_delta": 0.0},
+    "HARD": {"deg_per_lap": 0.055, "cliff_lap": 38, "cliff_deg_seconds": 1.5, "base_delta": 0.2}
+  },
+  "weather_windows": [],
+  "pit_traffic_windows": [{"lap_start": 9, "lap_end": 13, "penalty": 3.0}]
+}

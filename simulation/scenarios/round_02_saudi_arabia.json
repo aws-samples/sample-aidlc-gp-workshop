@@ -1,0 +1,17 @@
+{
+  "scenario_name": "Saudi Arabian GP — Jeddah",
+  "total_laps": 50,
+  "base_lap_time": 88.0,
+  "pit_lane_time_loss": 22.5,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {"deg_per_lap": 0.11, "cliff_lap": 16, "cliff_deg_seconds": 2.3, "base_delta": -0.3},
+    "MEDIUM": {"deg_per_lap": 0.06, "cliff_lap": 32, "cliff_deg_seconds": 1.6, "base_delta": 0.0},
+    "HARD": {"deg_per_lap": 0.035, "cliff_lap": 46, "cliff_deg_seconds": 1.1, "base_delta": 0.2}
+  },
+  "weather_windows": [],
+  "pit_traffic_windows": [{"lap_start": 14, "lap_end": 18, "penalty": 3.0}],
+  "safety_car_windows": [{"start_lap": 30, "end_lap": 33, "lap_time": 108.0}]
+}

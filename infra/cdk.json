@@ -1,0 +1,8 @@
+{
+  "app": "python3 app.py",
+  "context": {
+    "@aws-cdk/aws-apigateway:usagePlanKeyOrderInsensitiveId": true,
+    "@aws-cdk/aws-lambda-nodejs:useLatestRuntimeByDefault": true,
+    "cf_distribution_suffix": ""
+  }
+}

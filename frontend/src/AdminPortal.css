@@ -1,0 +1,271 @@
+.admin-portal {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  min-height: 100vh;
+  color: #e0e0e0;
+}
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.admin-header h1 {
+  flex: 1;
+  font-size: 1.5rem;
+  margin: 0;
+  text-align: center;
+}
+
+.admin-back,
+.admin-logout {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ccc;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.admin-back:hover,
+.admin-logout:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+/* Login form */
+.admin-login {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 320px;
+  margin: 3rem auto;
+}
+
+.admin-login input {
+  padding: 0.65rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.admin-login input::placeholder {
+  color: #888;
+}
+
+.admin-login button {
+  padding: 0.65rem;
+  border-radius: 6px;
+  border: none;
+  background: #dc2626;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.admin-login button:hover:not(:disabled) {
+  background: #ef4444;
+}
+
+.admin-login button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.admin-error {
+  color: #f87171;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* Status message */
+.admin-status {
+  background: rgba(34, 197, 94, 0.15);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  color: #4ade80;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.admin-loading {
+  text-align: center;
+  color: #888;
+  padding: 2rem;
+}
+
+/* Dashboard cards */
+.admin-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.admin-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.admin-card-info {
+  flex: 1;
+}
+
+.admin-card-info h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1rem;
+}
+
+.admin-card-info p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* Toggle button */
+.admin-toggle {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: none;
+  font-weight: 700;
+  font-size: 0.8rem;
+  cursor: pointer;
+  min-width: 100px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.admin-toggle.off {
+  background: rgba(34, 197, 94, 0.2);
+  color: #4ade80;
+  border: 1px solid rgba(34, 197, 94, 0.4);
+}
+
+.admin-toggle.off:hover {
+  background: rgba(34, 197, 94, 0.3);
+}
+
+.admin-toggle.on {
+  background: rgba(239, 68, 68, 0.2);
+  color: #f87171;
+  border: 1px solid rgba(239, 68, 68, 0.4);
+}
+
+.admin-toggle.on:hover {
+  background: rgba(239, 68, 68, 0.3);
+}
+
+.admin-toggle:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.admin-toggle.projector {
+  background: rgba(37, 99, 235, 0.2);
+  color: #60a5fa;
+  border: 1px solid rgba(37, 99, 235, 0.4);
+}
+
+.admin-toggle.projector:hover {
+  background: rgba(37, 99, 235, 0.3);
+}
+
+/* Section label */
+.admin-section-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #f87171;
+  margin-top: 0.75rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+/* Reset section */
+.admin-card-danger {
+  border-color: rgba(239, 68, 68, 0.2);
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.admin-card-danger .admin-card-info {
+  margin-bottom: 0.5rem;
+}
+
+.admin-reset-btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  background: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.admin-reset-btn:hover {
+  background: rgba(239, 68, 68, 0.25);
+}
+
+.admin-reset-confirm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.admin-reset-confirm p {
+  color: #f87171;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.admin-reset-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.admin-reset-confirm-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: none;
+  background: #dc2626;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-reset-confirm-btn:hover:not(:disabled) {
+  background: #ef4444;
+}
+
+.admin-reset-confirm-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.admin-reset-cancel-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.admin-reset-cancel-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}

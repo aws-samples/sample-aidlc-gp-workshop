@@ -1,0 +1,17 @@
+{
+  "scenario_name": "Dutch GP — Zandvoort",
+  "total_laps": 72,
+  "base_lap_time": 71.0,
+  "pit_lane_time_loss": 20.5,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {"deg_per_lap": 0.13, "cliff_lap": 14, "cliff_deg_seconds": 2.6, "base_delta": -0.3},
+    "MEDIUM": {"deg_per_lap": 0.07, "cliff_lap": 29, "cliff_deg_seconds": 1.8, "base_delta": 0.0},
+    "HARD": {"deg_per_lap": 0.04, "cliff_lap": 43, "cliff_deg_seconds": 1.2, "base_delta": 0.2}
+  },
+  "weather_windows": [],
+  "pit_traffic_windows": [{"lap_start": 12, "lap_end": 16, "penalty": 3.0}],
+  "safety_car_windows": [{"start_lap": 40, "end_lap": 43, "lap_time": 92.0}]
+}

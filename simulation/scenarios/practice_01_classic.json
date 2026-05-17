@@ -1,0 +1,30 @@
+{
+  "scenario_name": "Classic Dry Race — Melbourne",
+  "total_laps": 57,
+  "base_lap_time": 78.5,
+  "pit_lane_time_loss": 22.0,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {
+      "deg_per_lap": 0.12,
+      "cliff_lap": 15,
+      "cliff_deg_seconds": 2.5,
+      "base_delta": -0.3
+    },
+    "MEDIUM": {
+      "deg_per_lap": 0.07,
+      "cliff_lap": 30,
+      "cliff_deg_seconds": 1.8,
+      "base_delta": 0.0
+    },
+    "HARD": {
+      "deg_per_lap": 0.04,
+      "cliff_lap": 45,
+      "cliff_deg_seconds": 1.2,
+      "base_delta": 0.2
+    }
+  },
+  "weather_windows": []
+}

@@ -1,0 +1,9 @@
+{
+  "team_name": "Hallucination Racing",
+  "starting_fuel_kg": 60.0,
+  "pit_stops": 1,
+  "strategy": [
+    {"compound": "MEDIUM", "start_lap": 1, "end_lap": 28},
+    {"compound": "HARD", "start_lap": 29, "end_lap": 57, "refuel_kg": 55.1}
+  ]
+}

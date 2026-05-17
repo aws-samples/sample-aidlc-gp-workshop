@@ -1,0 +1,17 @@
+{
+  "scenario_name": "Las Vegas GP — Las Vegas Strip Circuit",
+  "total_laps": 50,
+  "base_lap_time": 93.0,
+  "pit_lane_time_loss": 24.0,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {"deg_per_lap": 0.09, "cliff_lap": 19, "cliff_deg_seconds": 2.0, "base_delta": -0.3},
+    "MEDIUM": {"deg_per_lap": 0.05, "cliff_lap": 36, "cliff_deg_seconds": 1.4, "base_delta": 0.0},
+    "HARD": {"deg_per_lap": 0.03, "cliff_lap": 48, "cliff_deg_seconds": 1.0, "base_delta": 0.2}
+  },
+  "weather_windows": [],
+  "pit_traffic_windows": [{"lap_start": 17, "lap_end": 21, "penalty": 3.0}],
+  "safety_car_windows": [{"start_lap": 25, "end_lap": 28, "lap_time": 113.0}]
+}

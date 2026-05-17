@@ -1,0 +1,47 @@
+{
+  "gp": "GP",
+  "pts": "pts",
+  "of": "of",
+  "yes": "Yes",
+  "no": "No",
+  "loading": "Loading...",
+  "back": "Back",
+  "exit": "Exit",
+  "you": "you",
+  "speaking": "speaking",
+  "frozen": "(Frozen)",
+  "final": "(Final)",
+  "na": "N/A",
+  "lines": "lines",
+  "remaining": "remaining",
+  "version": "Version",
+  "reconnecting": "Reconnecting...",
+  "phaseLabels": {
+    "product_discovery": "Specifications"
+  },
+  "shortApproach": {
+    "Dynamic Programming": "DP Solver",
+    "Enumerate & Simulate": "Enum & Sim"
+  },
+  "handRaise": {
+    "youHaveFloor": "You have the floor",
+    "releaseFloor": "Release Floor",
+    "requesting": "Requesting...",
+    "hasFloor": "{{name}} has the floor",
+    "takeOver": "Take Over the Floor",
+    "requestFloor": "Request the Floor"
+  },
+  "telemetry": {
+    "question": "QUESTION",
+    "of": "of",
+    "phase": "PHASE",
+    "funcSpecs": "Func Specs",
+    "techSpecs": "Tech Specs",
+    "progress": "PROGRESS"
+  },
+  "confirm": {
+    "checkTeamReady": "Check that your team is ready to proceed",
+    "yesLetsGo": "Yes, let\u2019s go",
+    "notYet": "Not yet"
+  }
+}

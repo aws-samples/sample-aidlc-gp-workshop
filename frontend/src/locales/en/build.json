@@ -1,0 +1,70 @@
+{
+  "mode": {
+    "spec": "Spec",
+    "build": "Build"
+  },
+  "header": {
+    "productSpec": "\u2014 Product Spec",
+    "modify": "Modify",
+    "buildingV": "Building V{{version}}...",
+    "raceEngineerBuilding": "Race Engineer is building V{{version}}...",
+    "elapsed": "Elapsed",
+    "tools": "Tools"
+  },
+  "loading": {
+    "title": "Race Engineer is building your AI Race Strategist...",
+    "line1": "> Initialising Race Engineer...",
+    "line2": "> Reading PRD and analysing requirements...",
+    "line3": "> Writing strategy code and tests...",
+    "line4": "> Running 24 championship scenarios...",
+    "line5": "> Finalising results...",
+    "autonomous": "The agent works autonomously \u2014 output appears as each step completes."
+  },
+  "stats": {
+    "version": "Version",
+    "time": "Time",
+    "championship": "Championship",
+    "tokensUsed": "Tokens Used",
+    "budgetLeft": "Budget Left",
+    "buildSuccess": "Build Success",
+    "podiums": "Podiums",
+    "cost": "Cost"
+  },
+  "insights": {
+    "title": "Build Insights",
+    "roleYou": "You",
+    "roleGuardrail": "Content Policy",
+    "generating": "Generating build insights...",
+    "translating": "Translating build insights...",
+    "inputPlaceholder": "Ask a follow-up question about this build...",
+    "ask": "Ask"
+  },
+  "sections": {
+    "specDecisions": "Spec Decisions",
+    "raceResults": "Race Results",
+    "dnfTooltip": "Did Not Finish \u2014 tyre or strategy failure",
+    "dnf": "DNF",
+    "standings": "Championship Standings",
+    "generatedCode": "Generated Code",
+    "fullOutput": "Full Build Output",
+    "buildLog": "Build Log",
+    "buildFailed": "Build v{{version}} Failed"
+  },
+  "tokens": {
+    "tokenBudget": "Token Budget",
+    "remaining": "remaining",
+    "purchasing": "Purchasing...",
+    "buyTokens": "Buy 25K tokens",
+    "penalty": "Penalty: \u22125 championship pts per purchase"
+  },
+  "actions": {
+    "modifySpecRerun": "Modify Spec & Rerun",
+    "buildStarting": "Build starting automatically..."
+  },
+  "chart": {
+    "title": "Build Performance",
+    "raceTime": "Race Time",
+    "tokensUsed": "Tokens Used",
+    "dnfSuffix": "DNF"
+  }
+}

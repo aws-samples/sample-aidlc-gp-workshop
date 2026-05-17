@@ -1,0 +1,17 @@
+{
+  "scenario_name": "Canadian GP — Circuit Gilles Villeneuve",
+  "total_laps": 70,
+  "base_lap_time": 73.5,
+  "pit_lane_time_loss": 21.0,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {"deg_per_lap": 0.11, "cliff_lap": 16, "cliff_deg_seconds": 2.4, "base_delta": -0.3},
+    "MEDIUM": {"deg_per_lap": 0.065, "cliff_lap": 31, "cliff_deg_seconds": 1.7, "base_delta": 0.0},
+    "HARD": {"deg_per_lap": 0.04, "cliff_lap": 45, "cliff_deg_seconds": 1.2, "base_delta": 0.2},
+    "WET": {"deg_per_lap": 0.05, "cliff_lap": 35, "cliff_deg_seconds": 1.5, "base_delta": 1.0}
+  },
+  "weather_windows": [{"type": "rain", "start_lap": 52, "end_lap": 70}],
+  "pit_traffic_windows": [{"lap_start": 14, "lap_end": 18, "penalty": 3.0}]
+}

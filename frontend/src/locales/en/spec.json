@@ -1,0 +1,124 @@
+{
+  "carousel": {
+    "objectiveTitle": "Objective",
+    "objectiveP1": "You are the product owner building an AI Race Strategist. Your product will generate a pit stop strategy from real race data \u2014 tyre compounds, weather, fuel loads, and more.",
+    "objectiveP2": "A simulator runs your strategy across all 24 Grand Prix of the season, producing a race time for each. Your times are compared against every other team to determine finishing positions and championship points.",
+    "objectiveHighlight": "The team with the most championship points wins the game.",
+    "stepsTitle": "Steps",
+    "stepSpec": "SPEC",
+    "stepSpecDesc": "Answer 6 quick questions to define your AI Race Strategist \u2014 risk, pit stops, weather, priorities, approach, and methodology.",
+    "stepBuild": "BUILD",
+    "stepBuildDesc": "The Race Engineer AI uses your spec as the blueprint to build the strategy agent.",
+    "stepIterate": "ITERATE",
+    "stepIterateDesc": "Review results, refine your spec, and rebuild to climb the championship standings.",
+    "swipeHint": "Swipe or drag for more info \u2192",
+    "strategy101Title": "Race Strategy 101",
+    "strategy101Intro": "A Grand Prix race strategist is the team's \u201cchess player\u201d behind the scenes: their only job is to figure out the fastest way for their driver to get from the start to the finish and then make sure it happens. In super-simple terms, they decide:",
+    "tyresLabel": "TYRES",
+    "tyresDesc": "Grand Prix racing has soft, medium, hard, and wet tyres. Softs are fast but wear out quickly \u2014 hards last longer but are slower. Keeping dry tyres on in wet weather risks an accident and a DNF (Do Not Finish).",
+    "pitStopsLabel": "PIT STOPS",
+    "pitStopsDesc": "Every stop to change tyres costs ~20\u201330 seconds. The run between stops is called a <strong>stint</strong> \u2014 a 2-stop race has 3 stints, each on a different tyre. Getting the timing right is the difference between winning and losing.",
+    "weatherLabel": "WEATHER",
+    "weatherDesc": "Rain changes everything. Switch to wet tyres too late and you crash \u2014 switch too early and you lose pace.",
+    "safetyCarLabel": "SAFETY CAR",
+    "safetyCarDesc": "When there's an incident on track, a safety car bunches the field together and slows everyone down. Pit stops during a safety car cost much less time \u2014 a well-timed stop here can swing the race.",
+    "fuelLabel": "FUEL",
+    "fuelDesc": "A heavier car is slower. The strategist balances how much fuel to load against the pace trade-off.",
+    "jsonInputSummary": "JSON input format (for technical folks)",
+    "outputTitle": "What Your Strategist Produces",
+    "outputIntro": "For each Grand Prix, your AI Strategist must produce a race plan \u2014 essentially answering two questions:",
+    "stintsLabel": "STINTS",
+    "stintsDesc": "How to split the race into stints \u2014 which tyre to use for each stint, and when to pit. The plan must cover every lap from start to finish, using at least 2 different dry tyre compounds (part of championship regulations).",
+    "fuelOutputLabel": "FUEL",
+    "fuelOutputDesc": "How much fuel to load at the start. There's no refueling mid-race \u2014 load too much and the car is heavy and slow, too little and you won't finish.",
+    "dnfNote": "If the strategy breaks the rules or produces an incorrect format, the car is scored as a DNF (Do Not Finish) for that race.",
+    "jsonOutputSummary": "JSON output format (for technical folks)",
+    "sddTitle": "Why Spec-Driven Development?",
+    "sddP1": "You could just tell the AI what to build in one sentence \u2014 but vague instructions lead to vague results. You'd spend more time going back and forth, and nobody would remember why certain decisions were made.",
+    "sddP2": "A spec puts the thinking upfront. You define what you want clearly, once \u2014 then the AI builds it right the first time. Fewer revisions, better outcomes.",
+    "sddP3": "It also keeps everyone on the same page. Leaders know what was decided, builders know what to deliver, and the whole team can review requirements without needing to read code.",
+    "sddHighlight": "The clearer your spec, the better your AI Race Strategist."
+  },
+  "buttons": {
+    "joinSession": "Join Session \u2192",
+    "startSpec": "Start Specification Gathering \u2192",
+    "shipToEngineering": "Ship to Engineering \u2192"
+  },
+  "specComplete": "Spec complete \u2014 your strategy is being built!",
+  "racingToNext": "Racing to next decision point...",
+  "reviewChoices": "Review your choices before shipping to the Race Engineer.",
+  "finalNotesLabel": "Anything else for the Race Engineer?",
+  "finalNotesPlaceholder": "Optional: add context, constraints, or creative ideas...",
+  "needFloorToShip": "You need the floor to ship",
+  "decision": {
+    "rankHint": "Drag to reorder \u2014 #1 is highest priority",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "dismiss": "Dismiss",
+    "inputPlaceholder": "Ask a question or enter a custom input...",
+    "sendToSpecLead": "Send to Spec Lead",
+    "waitingForSpecLead": "Waiting for Spec Lead...",
+    "confirmChoice": "Confirm Choice",
+    "specifications": "Specifications",
+    "previousBuildInsights": "Previous Build Insights",
+    "buildVersion": "Build {{version}}"
+  },
+  "topics": {
+    "riskProfile": "Risk Profile",
+    "pitStopBudget": "Pit Stop Budget",
+    "weatherGamble": "Weather Gamble",
+    "strategicPriorities": "Strategic Priorities",
+    "implementationApproach": "Implementation Approach",
+    "codingMethodology": "Coding Methodology"
+  },
+  "pitLaneLabels": ["Risk", "Pit Stops", "Weather", "Priorities", "Approach", "Method"],
+  "narratives": {
+    "riskProfile": "How much risk should your strategist take? A conservative call protects what you have \u2014 safe finishes, no DNFs. An aggressive call might gain 3 positions \u2014 or lose 5.",
+    "pitStopBudget": "Each pit stop costs ~22 seconds. What's the maximum number of stops your strategist should plan for?",
+    "weatherGamble": "Rain is the great equalizer. When clouds roll in, does your strategist react immediately or gamble for position?",
+    "strategicPriorities": "Drag to rank what matters most to your strategist when making real-time calls.",
+    "implementationApproach": "Choose how your Race Engineer builds the strategy code.",
+    "codingMethodology": "Choose the coding methodology for your Race Engineer."
+  },
+  "sliderLabels": {
+    "risk": {
+      "1": "Play it safe",
+      "5": "Balanced",
+      "10": "Aggressive"
+    },
+    "weather": {
+      "1": "Pit immediately",
+      "3": "Wait and see",
+      "5": "Gamble \u2014 stay out"
+    }
+  },
+  "options": {
+    "pitStop": [
+      "1 stop maximum \u2014 protect track position",
+      "Up to 2 stops \u2014 balance pace and position",
+      "No limit \u2014 the AI decides based on conditions",
+      "As few as possible \u2014 only pit when forced"
+    ],
+    "priorities": [
+      "Tyre life \u2014 protect the rubber, go long",
+      "Adaptability \u2014 react fast to changing conditions",
+      "Aggression windows \u2014 push hard when the gap is there"
+    ],
+    "approach": ["LLM-based", "Heuristic", "Dynamic Programming", "Enumerate & Simulate"],
+    "approachDesc": [
+      "Sends each scenario data to an AI LLM model and generate the strategy",
+      "Writes rule-based if/then code driven by your spec decisions",
+      "Uses a shortest-path algorithm across all lap/compound states",
+      "Tries every valid combination, simulates each, keeps the fastest"
+    ],
+    "methodology": [
+      "Test Driven Development \u2014 tests first, then code to pass",
+      "Diff & Review \u2014 code first, then review and iterate"
+    ],
+    "methodologyDesc": [
+      "Writes tests first as passing criteria, then iterates until all pass. Predictable, audit-ready.",
+      "Writes code first, then reviews diffs and iterates on quality. Faster to first draft, exploratory."
+    ],
+    "multiSelectNote": "Select up to 2 \u2014 multiple selections trigger parallel builds"
+  }
+}

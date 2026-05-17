@@ -1,0 +1,16 @@
+{
+  "scenario_name": "Monaco GP — Circuit de Monaco",
+  "total_laps": 78,
+  "base_lap_time": 73.0,
+  "pit_lane_time_loss": 25.0,
+  "car_delta": 0.0,
+  "fuel_kg_per_lap": 1.9,
+  "fuel_effect_per_kg": 0.025,
+  "available_compounds": {
+    "SOFT": {"deg_per_lap": 0.08, "cliff_lap": 22, "cliff_deg_seconds": 2.0, "base_delta": -0.3},
+    "MEDIUM": {"deg_per_lap": 0.045, "cliff_lap": 40, "cliff_deg_seconds": 1.4, "base_delta": 0.0},
+    "WET": {"deg_per_lap": 0.04, "cliff_lap": 36, "cliff_deg_seconds": 1.3, "base_delta": 1.0}
+  },
+  "weather_windows": [{"type": "rain", "start_lap": 50, "end_lap": 65}],
+  "pit_traffic_windows": [{"lap_start": 20, "lap_end": 24, "penalty": 3.0}]
+}

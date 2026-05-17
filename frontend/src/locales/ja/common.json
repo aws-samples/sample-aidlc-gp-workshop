@@ -1,0 +1,47 @@
+{
+  "gp": "GP",
+  "pts": "pts",
+  "of": "/",
+  "yes": "はい",
+  "no": "いいえ",
+  "loading": "読み込み中...",
+  "back": "戻る",
+  "exit": "終了",
+  "you": "あなた",
+  "speaking": "発言中",
+  "frozen": "（確定済み）",
+  "final": "（最終）",
+  "na": "N/A",
+  "lines": "行",
+  "remaining": "残り",
+  "version": "バージョン",
+  "reconnecting": "再接続中...",
+  "phaseLabels": {
+    "product_discovery": "仕様"
+  },
+  "shortApproach": {
+    "Dynamic Programming": "DPソルバー",
+    "Enumerate & Simulate": "列挙＆シミュレート"
+  },
+  "handRaise": {
+    "youHaveFloor": "あなたが発言権を持っています",
+    "releaseFloor": "発言権を返す",
+    "requesting": "リクエスト中...",
+    "hasFloor": "{{name}}が発言中です",
+    "takeOver": "発言権を取得する",
+    "requestFloor": "発言権をリクエストする"
+  },
+  "telemetry": {
+    "question": "質問",
+    "of": "/",
+    "phase": "フェーズ",
+    "funcSpecs": "機能仕様",
+    "techSpecs": "技術仕様",
+    "progress": "進捗"
+  },
+  "confirm": {
+    "checkTeamReady": "チームが次に進む準備ができているか確認してください",
+    "yesLetsGo": "はい、行きましょう",
+    "notYet": "まだです"
+  }
+}
