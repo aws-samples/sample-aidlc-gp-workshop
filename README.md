@@ -89,6 +89,13 @@ That's the workshop URL to share with participants.
 5. Between sessions: `./scripts/reset_game.sh` wipes all teams, messages,
    builds, and leaderboard records
 
+Before a real session, confirm the deployed instance can handle the number of
+teams building at once with `./scripts/load_test.sh <N>`. It spreads `N`
+parallel builds over a 1-minute window across the seeded teams (max 2 per team,
+mirroring real usage) and reports a PASS/FAIL verdict with success rate and
+build-latency stats (p50/p95/max). It only touches normal build state; run
+`./scripts/reset_game.sh` afterwards to restore a clean slate.
+
 ## Updating After a Deploy
 
 ```bash
