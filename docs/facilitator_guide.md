@@ -8,7 +8,7 @@ The game teaches how AI collaboration works in practice — participants make hi
 
 **Duration**: 45–90 minutes depending on group size and discussion depth.
 
-**Team size**: 1–5 people per team. Up to 13 teams can play simultaneously.
+**Team size**: 1–5 people per team. Up to 50 teams can play simultaneously. The deploy seeds 10 teams by default; pass `--num-teams N` (1-50) to `deploy_all.sh` (or `deploy.sh`) to size it to your expected attendance.
 
 ---
 
@@ -29,7 +29,7 @@ The game teaches how AI collaboration works in practice — participants make hi
 ### 1. Join a Team
 
 - Players open the game URL in their browser — no login or account needed.
-- The home screen shows 13 teams with AI-themed names (e.g., Attention Head Racing, Latent Space Motors, Embeddings Engineering).
+- The home screen shows the seeded teams (10 by default, up to 50) with AI-themed names (e.g., Attention Head Racing, Latent Space Motors, Embeddings Engineering).
 - Each player picks a team and enters a nickname to join.
 - Multiple players can join the same team to collaborate.
 
@@ -287,7 +287,7 @@ If you're running multiple sessions on the same deployment, reset the game betwe
 - **From the Admin Portal**: Click **Reset Game** in the Danger Zone section (requires confirmation)
 - **From the CLI**: `./scripts/reset_game.sh` — invokes the reset Lambda directly (pass `--profile <name>` to target a specific AWS profile)
 
-Both methods wipe all teams, messages, builds, progress, and all-time records. After reset, re-seed teams with `./scripts/deploy.sh --seed` or `./scripts/deploy_all.sh --seed`.
+Both methods wipe all teams, messages, builds, progress, and all-time records. After reset, re-seed teams with `./scripts/deploy.sh --seed` or `./scripts/deploy_all.sh --seed` (add `--num-teams N`, 1-50, to change the count from the default of 10).
 
 For a completely fresh event URL (so previous attendees can't access the new event), deploy with `--new-cf-distribution` — this creates a new CloudFront distribution with a new URL.
 

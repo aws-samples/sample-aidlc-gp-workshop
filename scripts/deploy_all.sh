@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
 # Deploy everything: AgentCore agent + CDK infra + Lambda code + Frontend + CloudFront invalidation.
 #
-# Usage: ./scripts/deploy_all.sh --profile <name> [--seed] [--skip-agent] [--skip-cdk] [--skip-frontend] [--stack <variant>] [--new-cf-distribution] [--create-admin <password>]
+# Usage: ./scripts/deploy_all.sh --profile <name> [--seed] [--num-teams <N>] [--skip-agent] [--skip-cdk] [--skip-frontend] [--stack <variant>] [--new-cf-distribution] [--create-admin <password>]
 #   --profile <name>          AWS CLI profile (required — prevents accidental deploys to the wrong account)
 #   --seed                    Re-seed teams into DynamoDB
+#   --num-teams <N>           Number of teams to seed (1-50, default 10). Only used with --seed.
 #   --skip-agent              Skip AgentCore agent deploy (use existing runtime)
 #   --skip-cdk                Skip CDK deploy (only update Lambda code + frontend)
 #   --skip-frontend           Skip frontend build + S3 sync + CloudFront invalidation
@@ -22,6 +23,7 @@ PROJECT_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 
 AWS_PROFILE_NAME=""
 SEED=false
+NUM_TEAMS=10
 SKIP_AGENT=false
 SKIP_CDK=false
 SKIP_FRONTEND=false
@@ -32,6 +34,7 @@ while [[ $# -gt 0 ]]; do
     case "$1" in
         --profile)               AWS_PROFILE_NAME="$2"; shift 2 ;;
         --seed)                  SEED=true; shift ;;
+        --num-teams)             NUM_TEAMS="$2"; shift 2 ;;
         --skip-agent)            SKIP_AGENT=true; shift ;;
         --skip-cdk)              SKIP_CDK=true; shift ;;
         --skip-frontend)         SKIP_FRONTEND=true; shift ;;
@@ -64,6 +67,15 @@ fi
 export AWS_PROFILE="$AWS_PROFILE_NAME"
 unset AWS_DEFAULT_PROFILE 2>/dev/null || true
 
+# Validate team count up front (before any AWS calls) so a bad value fails fast
+# instead of part-way through a deploy. Only relevant when seeding.
+if $SEED; then
+    if ! [[ "$NUM_TEAMS" =~ ^[0-9]+$ ]] || (( NUM_TEAMS < 1 || NUM_TEAMS > 50 )); then
+        echo "ERROR: --num-teams must be an integer between 1 and 50 (got: $NUM_TEAMS)." >&2
+        exit 1
+    fi
+fi
+
 REGION="us-west-2"
 ACCOUNT_ID=$(aws sts get-caller-identity --query Account --output text)
 
@@ -79,7 +91,7 @@ echo "  Agent:    $( $SKIP_AGENT && echo 'SKIP' || echo 'deploy' )"
 echo "  CDK:      $( $SKIP_CDK && echo 'SKIP' || echo 'deploy' )"
 echo "  Lambdas:  deploy"
 echo "  Frontend: $( $SKIP_FRONTEND && echo 'SKIP' || echo 'build + deploy' )"
-echo "  Seed:     $( $SEED && echo 'yes' || echo 'no' )"
+echo "  Seed:     $( $SEED && echo "yes (${NUM_TEAMS} teams)" || echo 'no' )"
 echo "  Admin:    $( [ -n \"$CREATE_ADMIN_PW\" ] && echo 'create' || echo 'no' )"
 echo "  New CF:   $( $NEW_CF_DIST && echo 'YES — new URL' || echo 'no' )"
 echo "=========================================="
@@ -282,9 +294,9 @@ echo ""
 
 # ── 6. Seed Teams ──────────────────────────────────────────────────────────
 if $SEED; then
-    echo "Step 6: Seeding teams..."
+    echo "Step 6: Seeding ${NUM_TEAMS} teams..."
     cd "$PROJECT_ROOT"
-    python3 scripts/seed_teams.py
+    python3 scripts/seed_teams.py --num-teams "$NUM_TEAMS"
     echo ""
 fi
 

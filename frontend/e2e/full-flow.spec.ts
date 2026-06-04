@@ -474,11 +474,13 @@ test.describe('Hand-raise / floor control', () => {
 })
 
 test.describe('API smoke tests', () => {
-  test('/teams returns 13 teams with expected fields', async () => {
+  test('/teams returns the seeded teams with expected fields', async () => {
     const res = await signedFetch(`${API_URL}/teams`)
     expect(res.ok).toBe(true)
     const teams = await res.json()
-    expect(teams).toHaveLength(13)
+    // The seeded count is configurable (--num-teams, 1-50, default 10).
+    expect(teams.length).toBeGreaterThanOrEqual(1)
+    expect(teams.length).toBeLessThanOrEqual(50)
     for (const team of teams) {
       expect(team).toHaveProperty('team_id')
       expect(team).toHaveProperty('team_name')
