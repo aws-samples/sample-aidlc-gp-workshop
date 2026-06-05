@@ -695,77 +695,38 @@ class GPGameStack(cdk.Stack):
             ),
         )
 
-        http_api.add_routes(
-            path="/teams",
-            methods=[apigwv2.HttpMethod.GET],
-            integration=HttpLambdaIntegration("TeamsIntegration", teams_fn),
-        )
-
-        http_api.add_routes(
-            path="/teams/{team_id}/messages",
-            methods=[apigwv2.HttpMethod.GET, apigwv2.HttpMethod.POST],
-            integration=HttpLambdaIntegration("PollIntegration", poll_fn),
-        )
-
-        http_api.add_routes(
-            path="/teams/{team_id}/reset",
-            methods=[apigwv2.HttpMethod.POST],
-            integration=HttpLambdaIntegration("ResetIntegration", reset_fn),
-        )
-
-        http_api.add_routes(
-            path="/teams/{team_id}/generate",
-            methods=[apigwv2.HttpMethod.POST],
-            integration=HttpLambdaIntegration("GenerateIntegration", generate_fn),
-        )
-
-        http_api.add_routes(
-            path="/teams/{team_id}/lock-prd",
-            methods=[apigwv2.HttpMethod.POST],
-            integration=HttpLambdaIntegration("LockPrdIntegration", lock_prd_fn),
-        )
-
-        http_api.add_routes(
-            path="/teams/{team_id}/buy-tokens",
-            methods=[apigwv2.HttpMethod.POST],
-            integration=HttpLambdaIntegration("BuyTokensIntegration", buy_tokens_fn),
-        )
-
-        http_api.add_routes(
-            path="/teams/{team_id}/quick-build",
-            methods=[apigwv2.HttpMethod.POST],
-            integration=HttpLambdaIntegration("QuickBuildIntegration", quick_build_fn),
-        )
-
-        http_api.add_routes(
-            path="/teams/{team_id}/build-summary",
-            methods=[apigwv2.HttpMethod.POST],
-            integration=HttpLambdaIntegration("BuildSummaryIntegration", build_summary_fn),
-        )
-
-        http_api.add_routes(
-            path="/teams/{team_id}/build-qa",
-            methods=[apigwv2.HttpMethod.POST],
-            integration=HttpLambdaIntegration("BuildQAIntegration", build_qa_fn),
-        )
-
-        http_api.add_routes(
-            path="/reset-game",
-            methods=[apigwv2.HttpMethod.POST],
-            integration=HttpLambdaIntegration("ResetGameIntegration", reset_game_fn),
-        )
-
-        http_api.add_routes(
-            path="/alltime-leaderboard",
-            methods=[apigwv2.HttpMethod.GET],
-            integration=HttpLambdaIntegration("AlltimeIntegration", alltime_fn),
-        )
-
-        http_api.add_routes(
-            path="/admin/game-config",
-            methods=[apigwv2.HttpMethod.GET, apigwv2.HttpMethod.POST],
-            integration=HttpLambdaIntegration("AdminGameIntegration", admin_game_fn),
-        )
+        # API Gateway V2 intermittently returns a 409 ConflictException
+        # ("route already exists") when CloudFormation creates many routes on
+        # the same HttpApi concurrently, and a failed create can leave an
+        # orphan route that then blocks rollback/delete. Serialise route
+        # creation by chaining each route group to depend on the previous one.
+        GET = apigwv2.HttpMethod.GET
+        POST = apigwv2.HttpMethod.POST
+        route_specs = [
+            ("/teams", [GET], "TeamsIntegration", teams_fn),
+            ("/teams/{team_id}/messages", [GET, POST], "PollIntegration", poll_fn),
+            ("/teams/{team_id}/reset", [POST], "ResetIntegration", reset_fn),
+            ("/teams/{team_id}/generate", [POST], "GenerateIntegration", generate_fn),
+            ("/teams/{team_id}/lock-prd", [POST], "LockPrdIntegration", lock_prd_fn),
+            ("/teams/{team_id}/buy-tokens", [POST], "BuyTokensIntegration", buy_tokens_fn),
+            ("/teams/{team_id}/quick-build", [POST], "QuickBuildIntegration", quick_build_fn),
+            ("/teams/{team_id}/build-summary", [POST], "BuildSummaryIntegration", build_summary_fn),
+            ("/teams/{team_id}/build-qa", [POST], "BuildQAIntegration", build_qa_fn),
+            ("/reset-game", [POST], "ResetGameIntegration", reset_game_fn),
+            ("/alltime-leaderboard", [GET], "AlltimeIntegration", alltime_fn),
+            ("/admin/game-config", [GET, POST], "AdminGameIntegration", admin_game_fn),
+        ]
+        prev_routes: list = []
+        for path, methods, integration_id, fn in route_specs:
+            routes = http_api.add_routes(
+                path=path,
+                methods=methods,
+                integration=HttpLambdaIntegration(integration_id, fn),
+            )
+            for route in routes:
+                for prev in prev_routes:
+                    route.node.add_dependency(prev)
+            prev_routes = routes
 
         # -- Cognito unauth IAM role -------------------------------------------
         unauth_role = iam.Role(
