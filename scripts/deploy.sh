@@ -1,8 +1,9 @@
 #!/bin/bash
 # Deploy the GP Game infrastructure stack and update Lambda code.
-# Usage: ./scripts/deploy.sh --profile <name> [--seed] [--skip-frontend] [--stack <variant>] [--new-cf-distribution] [--create-admin <password>]
+# Usage: ./scripts/deploy.sh --profile <name> [--seed] [--num-teams <N>] [--skip-frontend] [--stack <variant>] [--new-cf-distribution] [--create-admin <password>]
 #   --profile <name>          AWS CLI profile (required — prevents accidental deploys to the wrong account)
 #   --seed                    Re-seed teams into DynamoDB (only needed on first deploy or reset)
+#   --num-teams <N>           Number of teams to seed (1-50, default 10). Only used with --seed.
 #   --skip-frontend           Skip frontend build + deploy (use when dist/ is pre-built)
 #   --stack <variant>         Stack variant (e.g. "v4"). Creates GPGameV4Stack with gp-game-v4-* resources.
 #   --new-cf-distribution     Force a new CloudFront distribution (new URL). Old URL stops working.
@@ -18,6 +19,7 @@ LAMBDA_DIR="$PROJECT_ROOT/lambda"
 # Parse args
 AWS_PROFILE_NAME=""
 SEED=false
+NUM_TEAMS=10
 SKIP_FRONTEND=false
 STACK_VARIANT=""
 NEW_CF_DIST=false
@@ -26,6 +28,7 @@ while [[ $# -gt 0 ]]; do
     case "$1" in
         --profile)               AWS_PROFILE_NAME="$2"; shift 2 ;;
         --seed)                  SEED=true; shift ;;
+        --num-teams)             NUM_TEAMS="$2"; shift 2 ;;
         --skip-frontend)         SKIP_FRONTEND=true; shift ;;
         --stack)                 STACK_VARIANT="$2"; shift 2 ;;
         --new-cf-distribution)   NEW_CF_DIST=true; shift ;;
@@ -54,6 +57,14 @@ if [ -z "$AWS_PROFILE_NAME" ]; then
 fi
 export AWS_PROFILE="$AWS_PROFILE_NAME"
 unset AWS_DEFAULT_PROFILE 2>/dev/null || true
+
+# Validate team count up front (before any AWS calls). Only relevant when seeding.
+if $SEED; then
+    if ! [[ "$NUM_TEAMS" =~ ^[0-9]+$ ]] || (( NUM_TEAMS < 1 || NUM_TEAMS > 50 )); then
+        echo "ERROR: --num-teams must be an integer between 1 and 50 (got: $NUM_TEAMS)." >&2
+        exit 1
+    fi
+fi
 
 REGION="us-west-2"
 ACCOUNT_ID=$(aws sts get-caller-identity --query Account --output text)
@@ -272,9 +283,9 @@ aws cloudfront create-invalidation \
 
 # 8. Seed teams (optional)
 if $SEED; then
-    echo "Step 8: Seeding teams..."
+    echo "Step 8: Seeding ${NUM_TEAMS} teams..."
     cd "$PROJECT_ROOT"
-    python3 scripts/seed_teams.py
+    python3 scripts/seed_teams.py --num-teams "$NUM_TEAMS"
 fi
 
 # 9. Create admin user (optional)

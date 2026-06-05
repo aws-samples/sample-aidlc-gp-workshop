@@ -13,21 +13,51 @@ export const USER_POOL_CLIENT_ID = import.meta.env.VITE_USER_POOL_CLIENT_ID || '
 
 export const SESSION_KEY = 'gpgame_session'
 
-export const TEAM_THEMES: Record<string, TeamTheme> = {
-  'hallucination':    { primary: '#dc2626', hover: '#ef4444', glow: 'rgba(220,38,38,0.3)',   bubble: '#7c1d1d' },
-  'context-window':   { primary: '#2563eb', hover: '#3b82f6', glow: 'rgba(37,99,235,0.3)',   bubble: '#1e3a5f' },
-  'token-limit':      { primary: '#c2410c', hover: '#ea580c', glow: 'rgba(194,65,12,0.3)',   bubble: '#7c2d12' },
-  'guardrails':       { primary: '#0f766e', hover: '#14b8a6', glow: 'rgba(15,118,110,0.3)',  bubble: '#134e4a' },
-  'fine-tuned':       { primary: '#047857', hover: '#10b981', glow: 'rgba(4,120,87,0.3)',    bubble: '#064e3b' },
-  'zero-shot':        { primary: '#0069cc', hover: '#0090ff', glow: 'rgba(0,105,204,0.3)',   bubble: '#0c4a6e' },
-  'chain-of-thought': { primary: '#2563eb', hover: '#60a5fa', glow: 'rgba(37,99,235,0.3)',   bubble: '#1e3a5f' },
-  'temperature':      { primary: '#4f46e5', hover: '#6366f1', glow: 'rgba(79,70,229,0.3)',   bubble: '#312e81' },
-  'prompt-injection': { primary: '#15803d', hover: '#22c55e', glow: 'rgba(21,128,61,0.3)',   bubble: '#14532d' },
-  'rag':              { primary: '#737373', hover: '#a3a3a3', glow: 'rgba(115,115,115,0.25)', bubble: '#404040' },
-  'embeddings':       { primary: '#a855f7', hover: '#c084fc', glow: 'rgba(168,85,247,0.3)',  bubble: '#581c87' },
-  'attention':        { primary: '#e11d48', hover: '#fb7185', glow: 'rgba(225,29,72,0.3)',   bubble: '#881337' },
-  'latent-space':     { primary: '#0891b2', hover: '#22d3ee', glow: 'rgba(8,145,178,0.3)',   bubble: '#164e63' },
+// The 50 seeded team IDs, in the same order as scripts/seed_teams.py TEAMS.
+// Colors are generated per index (see makeTheme below), so this order also
+// determines each team's hue. Keep it in sync with the Python seed list.
+export const TEAM_IDS: string[] = [
+  'hallucination', 'context-window', 'token-limit', 'guardrails', 'fine-tuned',
+  'zero-shot', 'chain-of-thought', 'temperature', 'prompt-injection', 'rag',
+  'embeddings', 'attention', 'latent-space', 'backprop', 'softmax',
+  'dropout', 'batch-norm', 'relu', 'transformer', 'diffusion',
+  'reinforcement', 'convolutional', 'overfitting', 'regularization', 'gradient',
+  'tokenizer', 'few-shot', 'vector-store', 'beam-search', 'multimodal',
+  'encoder', 'decoder', 'cross-entropy', 'inference', 'quantization',
+  'pruning', 'distillation', 'hyperparameter', 'epoch', 'loss-function',
+  'neural-net', 'perceptron', 'activation', 'weight-init', 'data-augment',
+  'semantic-search', 'vector-embed', 'llm-ops', 'context-cache', 'agentic',
+]
+
+// HSL -> #rrggbb. Pure math; runs once at module init.
+function hslToHex(h: number, s: number, l: number): string {
+  s /= 100
+  l /= 100
+  const k = (n: number) => (n + h / 30) % 12
+  const a = s * Math.min(l, 1 - l)
+  const f = (n: number) =>
+    l - a * Math.max(-1, Math.min(k(n) - 3, Math.min(9 - k(n), 1)))
+  const toHex = (x: number) =>
+    Math.round(255 * x).toString(16).padStart(2, '0')
+  return `#${toHex(f(0))}${toHex(f(8))}${toHex(f(4))}`
 }
+
+// Build a team theme from a single hue. Distinct hues -> distinct colors.
+function makeTheme(hue: number): TeamTheme {
+  const primary = hslToHex(hue, 70, 48)
+  const hover = hslToHex(hue, 75, 62)
+  const bubble = hslToHex(hue, 60, 22)
+  // glow is the primary as an rgba; reuse the rgb channels from the hex.
+  const r = parseInt(primary.slice(1, 3), 16)
+  const g = parseInt(primary.slice(3, 5), 16)
+  const b = parseInt(primary.slice(5, 7), 16)
+  return { primary, hover, glow: `rgba(${r},${g},${b},0.3)`, bubble }
+}
+
+// 50 teams, hues evenly spaced 360/50 = 7.2 degrees apart -> all distinct.
+export const TEAM_THEMES: Record<string, TeamTheme> = Object.fromEntries(
+  TEAM_IDS.map((id, i) => [id, makeTheme((i * 360) / TEAM_IDS.length)])
+)
 
 export const TEAM_COLORS: Record<string, string> = Object.fromEntries(
   Object.entries(TEAM_THEMES).map(([k, v]) => [k, v.primary])

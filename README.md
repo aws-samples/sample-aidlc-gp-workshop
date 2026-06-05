@@ -2,7 +2,7 @@
 
 A multiplayer, gamified workshop that teaches **AI-DLC (AI Development Life
 Cycle) practices**: spec-driven development, mob programming, and
-Test-Driven Development, through a racing theme. Up to 13 teams
+Test-Driven Development, through a racing theme. Up to 50 teams
 (1–5 people each) collaborate with AI agents to design and build a
 product that generates race strategies to compete in a simulated
 24-race Grand Prix championship.
@@ -26,7 +26,7 @@ account, and run with their teams in ~2 hours.
 
 ## How the Game Works
 
-1. **Join a team**: up to 13 pre-created teams with AI-themed names
+1. **Join a team**: up to 50 pre-created teams with AI-themed names
    (Hallucination Racing, Prompt Injection Racing, RAG Motorsport…)
 2. **Write the spec**: 6 guided decisions define your strategy (risk
    profile, pit stop budget, weather handling, priorities, implementation
@@ -61,8 +61,11 @@ cdk bootstrap --profile my-profile aws://ACCOUNT_ID/us-east-1
 
 # 2. One-shot deploy: agents + CDK infra + Lambdas + frontend, seed teams,
 #    create the admin user (used to control the game during a session)
-./scripts/deploy_all.sh --profile my-profile --seed --create-admin 'YourSecurePassword!'
+./scripts/deploy_all.sh --profile my-profile --seed --num-teams 10 --create-admin 'YourSecurePassword!'
 ```
+
+`--seed` seeds 10 teams by default. Pass `--num-teams N` (1-50) to seed a
+different number, sized to your expected attendance.
 
 `deploy_all.sh` will also run `cdk bootstrap` itself on first deploy if
 you skipped step 1, but bootstrapping up-front makes the failure modes
